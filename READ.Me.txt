@@ -1,0 +1,11 @@
+Instructions for Use
+
+1. Save the HTML file as index.html in your XAMPP htdocs folder
+
+2. Save the PHP files in the same directory
+
+3. Start Apache and MySQL in XAMPP
+
+4. Create the database and table using the SQL provided
+
+5. Access the application at http://localhost/index.html
